@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo manejar las rabietas con inteligencia emocional | Guía para Padres</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            main: '#0D9488', // Teal-600 (Turquesa calmante)
+                            light: '#F0FDFA', // Teal-50
+                            dark: '#115E59', // Teal-800
+                            accent: '#F97316', // Orange-500 (Coral suave)
+                            accentHover: '#EA580C', // Orange-600
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Open Sans', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; }
+        
+        .hero-pattern {
+            background-color: #f0fdfa;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230d9488' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .shadow-glow {
+            box-shadow: 0 0 20px rgba(13, 148, 136, 0.2);
+        }
+        
+        .dashed-border {
+            background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='16' ry='16' stroke='%230D9488FF' stroke-width='2' stroke-dasharray='12%2c 12' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+            border-radius: 16px;
+        }
+
+        /* Accordion transition */
+        .faq-content {
+            transition: max-height 0.3s ease-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+        .faq-input:checked ~ .faq-content {
+            max-height: 500px;
+        }
+        .faq-input:checked ~ label .fa-chevron-down {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="text-gray-700 antialiased">
+
+    <!-- Top Bar -->
+    <div class="bg-brand-dark text-white text-center py-2 text-sm font-semibold">
+        <i class="fas fa-bolt text-yellow-300 mr-2"></i> Oferta Especial por Tiempo Limitado: Consíguelo hoy por solo $7.99
+    </div>
+
+    <!-- SECCIÓN 1: HERO -->
+    <header class="hero-pattern pt-12 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+            
+            <!-- Columna Izquierda: Texto -->
+            <div class="text-center lg:text-left z-10 relative">
+                <span class="inline-block bg-teal-100 text-brand-dark px-4 py-1 rounded-full text-sm font-bold tracking-wide uppercase mb-6 shadow-sm">
+                    Basado en neurociencia infantil + 5 imprimibles
+                </span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-6">
+                    ¿Tu hijo grita, llora o se tira al suelo y <span class="text-brand-main">no sabes qué hacer?</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto lg:mx-0">
+                    Descubre cómo transformar el caos en conexión (sin perder la calma ni sentirte culpable). Herramientas prácticas para acompañar las crisis emocionales más intensas.
+                </p>
+                <a href="#oferta" class="inline-block bg-brand-accent hover:bg-brand-accentHover text-white font-bold text-lg md:text-xl py-4 px-8 rounded-full shadow-lg transform transition hover:-translate-y-1 hover:shadow-xl w-full md:w-auto">
+                    Quiero acompañar las rabietas con calma <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                
+                <!-- Trust indicators small -->
+                <div class="mt-6 flex items-center justify-center lg:justify-start gap-4 text-sm text-gray-500 font-semibold">
+                    <span class="flex items-center"><i class="fas fa-file-pdf text-red-500 mr-2"></i> Descarga Inmediata</span>
+                    <span class="flex items-center"><i class="fas fa-shield-alt text-teal-500 mr-2"></i> Compra Segura</span>
+                </div>
+            </div>
+            
+            <!-- Columna Derecha: ESPACIO PARA MOCKUP -->
+            <div class="relative mx-auto w-full max-w-sm lg:max-w-md">
+                <!-- Decorative Blob Background -->
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-teal-200/30 rounded-full blur-3xl -z-10"></div>
+                
+                <!-- MOCKUP PLACEHOLDER -->
+                <!-- Reemplaza la imagen de fondo o inserta tu img tag aquí -->
+                <div class="aspect-[3/4] bg-gradient-to-br from-gray-100 to-gray-200 rounded-xl shadow-2xl border-8 border-white flex flex-col items-center justify-center relative overflow-hidden transform rotate-[-2deg] hover:rotate-0 transition duration-500">
+                    
+                    <!-- Icono temporal para indicar dónde va la imagen -->
+                    <div class="text-center p-6">
+                        <i class="fas fa-book-open text-6xl text-brand-main mb-4 opacity-50"></i>
+                        <h3 class="text-xl font-bold text-gray-400 uppercase tracking-widest">Espacio para<br>Portada Ebook 3D</h3>
+                        <p class="text-xs text-gray-400 mt-2">(Recomendado: Imagen PNG con fondo transparente)</p>
+                    </div>
+
+                    <!-- Ejemplo de cómo se vería una imagen real (descomenta y usa tu URL) -->
+                    <!-- <img src="URL_DE_TU_MOCKUP.png" alt="Portada del Ebook" class="absolute inset-0 w-full h-full object-cover"> -->
+                    
+                    <!-- Badge Flotante sobre el libro -->
+                    <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md z-20">
+                        PDF + Audios
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- SECCIÓN 2: DOLOR -->
+    <section class="py-16 bg-white px-4">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-10">¿Te ha pasado esto? 💔</h2>
+            
+            <div class="space-y-4">
+                <div class="flex items-start bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+                    <i class="fas fa-times-circle text-red-400 text-xl mt-1 mr-4"></i>
+                    <p class="text-lg">Tu hijo hace berrinche en público y sientes todas las miradas sobre ti.</p>
+                </div>
+                <div class="flex items-start bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+                    <i class="fas fa-times-circle text-red-400 text-xl mt-1 mr-4"></i>
+                    <p class="text-lg">Llora inconsolablemente y nada de lo que haces parece funcionar.</p>
+                </div>
+                <div class="flex items-start bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+                    <i class="fas fa-times-circle text-red-400 text-xl mt-1 mr-4"></i>
+                    <p class="text-lg">Se tira al suelo, patea o grita por algo que te parece insignificante.</p>
+                </div>
+                <div class="flex items-start bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+                    <i class="fas fa-times-circle text-red-400 text-xl mt-1 mr-4"></i>
+                    <p class="text-lg">Sientes que estás haciendo algo mal porque no logras calmarlo.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-teal-50 p-8 rounded-2xl text-center border border-teal-100 shadow-sm">
+                <p class="text-xl font-semibold text-brand-dark mb-4">Si respondiste "sí" a una o más, necesitas saber esto:</p>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Detrás de cada rabieta <span class="font-bold text-red-500">NO</span> hay un niño malo ni manipulación.<br>
+                    Hay un <strong>cerebro inmaduro</strong> que aún no sabe cómo expresar emociones intensas.<br>
+                    Hay un sistema nervioso desbordado que pide ayuda.<br><br>
+                    Y hay un adulto —tú— que puede elegir entre <em>reaccionar</em> o <em>acompañar</em>.
+                </p>
+                <div class="mt-6 font-bold text-brand-main text-xl">
+                    Las rabietas no son un problema que resolver. Son una oportunidad para enseñar regulación emocional.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: SOLUCIÓN (Transformación) -->
+    <section class="py-16 bg-brand-main text-white px-4">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Imagina poder... ✨</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex items-start">
+                    <div class="bg-white/20 p-3 rounded-full mr-4 flex-shrink-0">
+                        <i class="fas fa-brain text-white text-xl"></i>
+                    </div>
+                    <p class="text-lg mt-2">Entender qué ocurre realmente en el cerebro de tu hijo durante una rabieta.</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-white/20 p-3 rounded-full mr-4 flex-shrink-0">
+                        <i class="fas fa-om text-white text-xl"></i>
+                    </div>
+                    <p class="text-lg mt-2">Mantener la calma cuando él no puede (incluso en público).</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-white/20 p-3 rounded-full mr-4 flex-shrink-0">
+                        <i class="fas fa-comments text-white text-xl"></i>
+                    </div>
+                    <p class="text-lg mt-2">Saber exactamente qué decir y qué hacer en medio de la crisis.</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-white/20 p-3 rounded-full mr-4 flex-shrink-0">
+                        <i class="fas fa-heart text-white text-xl"></i>
+                    </div>
+                    <p class="text-lg mt-2">Ayudarlo a regularse sin gritos, amenazas ni castigos.</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-white/20 p-3 rounded-full mr-4 flex-shrink-0">
+                        <i class="fas fa-shield-alt text-white text-xl"></i>
+                    </div>
+                    <p class="text-lg mt-2">Prevenir rabietas antes de que sucedan con rutinas simples.</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-white/20 p-3 rounded-full mr-4 flex-shrink-0">
+                        <i class="fas fa-infinity text-white text-xl"></i>
+                    </div>
+                    <p class="text-lg mt-2">Fortalecer tu vínculo incluso en los momentos más difíciles.</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <p class="text-2xl font-semibold mb-6">Eso no es un sueño. Es lo que aprenderás en este ebook.</p>
+                <a href="#oferta" class="inline-block bg-white text-brand-main hover:bg-gray-100 font-bold text-lg py-3 px-8 rounded-full shadow-lg transition duration-300">
+                    Ver lo que incluye
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: QUÉ APRENDERÁS -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-4">Lo que descubrirás dentro 📖</h2>
+            <p class="text-center text-gray-600 mb-12">En "Cómo manejar las rabietas con inteligencia emocional"</p>
+
+            <div class="space-y-6">
+                <!-- Capitulo 1 -->
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-8 border-brand-main">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">CAPÍTULO 1: Comprender las rabietas desde la neurociencia</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 ml-4">
+                        <li>Qué sucede en el cerebro del niño (sistema límbico vs corteza prefrontal).</li>
+                        <li>Por qué tu hijo NO puede calmarse solo (co-regulación emocional).</li>
+                        <li>Diferencia entre berrinche conductual y necesidad emocional profunda.</li>
+                        <li>Cómo tu presencia calma es su "cerebro auxiliar".</li>
+                    </ul>
+                </div>
+
+                <!-- Capitulo 2 -->
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-8 border-brand-main">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">CAPÍTULO 2: Qué necesita un niño cuando está en crisis</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 ml-4">
+                        <li>5 pasos específicos para acompañar durante una rabieta.</li>
+                        <li>Qué evitar (gritar, amenazar, decir "cálmate", retirarte).</li>
+                        <li>Cómo validar sin ceder: empatía + límites firmes.</li>
+                        <li>La lección emocional detrás del caos.</li>
+                    </ul>
+                </div>
+
+                <!-- Capitulo 3 -->
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-8 border-brand-main">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">CAPÍTULO 3: Cómo mantener TU calma cuando tu hijo no puede</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 ml-4">
+                        <li>Estrategia de respiración 4-2-6 (respaldada por neurociencia).</li>
+                        <li>Pausa consciente: pregúntate "¿necesita control o comprensión?".</li>
+                        <li>Palabra ancla para centrarte en segundos.</li>
+                        <li>Tu serenidad de hoy será su fortaleza de mañana.</li>
+                    </ul>
+                </div>
+
+                <!-- Capitulo 4 -->
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-8 border-brand-main">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">CAPÍTULO 4: Comunicación consciente</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 ml-4">
+                        <li>Qué decir y qué NO decir durante una rabieta.</li>
+                        <li>Frases que abren vs frases que bloquean (tabla comparativa).</li>
+                        <li>Cómo reparar cuando perdiste la calma.</li>
+                        <li>Perdón emocional: sanar lo que se dijo en medio del caos.</li>
+                    </ul>
+                </div>
+
+                <!-- Capitulo 5 -->
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-8 border-brand-main">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">CAPÍTULO 5: Prevención y Reducción</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 ml-4">
+                        <li>3 juegos de autorregulación: semáforo emocional, frasco de la calma.</li>
+                        <li>El rol de las pantallas en las rabietas modernas.</li>
+                        <li>Ideas de juegos antipantallas y hábitos familiares sanos.</li>
+                        <li>Cómo construir un hogar que enseña equilibrio.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 5: BONOS (Destacada) -->
+    <section class="py-16 px-4 bg-yellow-50 overflow-hidden relative">
+        <!-- Decoracion de fondo -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-yellow-200 rounded-full opacity-30"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 bg-brand-main rounded-full opacity-10"></div>
+
+        <div class="max-w-4xl mx-auto relative z-10">
+            <div class="text-center mb-10">
+                <span class="bg-brand-accent text-white px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wide">
+                    🎁 Solo por tiempo limitado
+                </span>
+                <h2 class="text-4xl font-extrabold text-gray-900 mt-4">ADEMÁS RECIBIRÁS ESTOS <span class="text-brand-main">5 IMPRIMIBLES GRATIS</span></h2>
+                <p class="text-lg text-gray-600 mt-2">Herramientas visuales listas para imprimir y usar hoy mismo.</p>
+            </div>
+
+            <!-- Contenedor de Bonos -->
+            <div class="dashed-border bg-white p-6 md:p-10 shadow-xl">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Bono 1 -->
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center text-brand-main text-2xl">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">#1: Mapa Emocional de tu Hijo</h4>
+                            <p class="text-sm text-gray-600">Plantilla para identificar detonantes y patrones.</p>
+                            <p class="text-sm font-semibold mt-1 text-gray-400 line-through">Valor: $4.99</p>
+                            <p class="text-sm font-bold text-brand-accent">HOY: GRATIS</p>
+                        </div>
+                    </div>
+
+                    <!-- Bono 2 -->
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center text-brand-main text-2xl">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">#2: Rueda de Emociones</h4>
+                            <p class="text-sm text-gray-600">Herramienta visual para que aprendan a nombrar lo que sienten.</p>
+                            <p class="text-sm font-semibold mt-1 text-gray-400 line-through">Valor: $3.99</p>
+                            <p class="text-sm font-bold text-brand-accent">HOY: GRATIS</p>
+                        </div>
+                    </div>
+
+                    <!-- Bono 3 -->
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center text-brand-main text-2xl">
+                            <i class="fas fa-cards"></i> <!-- Icon fallback for cards if not available, using similar -->
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">#3: 20 Tarjetas de Calma</h4>
+                            <p class="text-sm text-gray-600">Acciones reguladoras recortables que tu hijo puede elegir.</p>
+                            <p class="text-sm font-semibold mt-1 text-gray-400 line-through">Valor: $6.99</p>
+                            <p class="text-sm font-bold text-brand-accent">HOY: GRATIS</p>
+                        </div>
+                    </div>
+
+                    <!-- Bono 4 -->
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center text-brand-main text-2xl">
+                            <i class="fas fa-traffic-light"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">#4: Semáforo Emocional</h4>
+                            <p class="text-sm text-gray-600">Enseña autorregulación de forma visual y divertida.</p>
+                            <p class="text-sm font-semibold mt-1 text-gray-400 line-through">Valor: $3.99</p>
+                            <p class="text-sm font-bold text-brand-accent">HOY: GRATIS</p>
+                        </div>
+                    </div>
+
+                    <!-- Bono 5 -->
+                    <div class="flex gap-4 md:col-span-2 md:w-1/2 md:mx-auto">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center text-brand-main text-2xl">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">#5: Reto "7 Días Sin Gritos"</h4>
+                            <p class="text-sm text-gray-600">Desafío diario con reflexiones y prácticas.</p>
+                            <p class="text-sm font-semibold mt-1 text-gray-400 line-through">Valor: $4.99</p>
+                            <p class="text-sm font-bold text-brand-accent">HOY: GRATIS</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resumen de Valor -->
+                <div class="mt-8 pt-6 border-t border-gray-200 text-center">
+                    <p class="text-gray-500 font-medium">VALOR TOTAL DE LOS BONOS: <span class="line-through decoration-red-500">$24.95</span></p>
+                    <p class="text-2xl font-bold text-green-600">HOY: INCLUIDOS GRATIS 🎉</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 6: OFERTA (Pricing) -->
+    <section id="oferta" class="py-20 px-4 bg-brand-dark text-white relative">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">¿Cuánto vale la paz en tu hogar?</h2>
+            <p class="text-lg text-teal-100 mb-10">Una consulta con un psicólogo infantil cuesta entre $50-$100 USD. <br>Este kit completo te cuesta menos que una cena.</p>
+
+            <div class="bg-white text-gray-800 rounded-2xl shadow-2xl p-8 max-w-lg mx-auto relative transform transition hover:scale-105 duration-300 mt-12">
+                
+                <!-- MINI MOCKUP EN ZONA DE PAGO (Space added) -->
+                <div class="absolute -top-16 left-1/2 transform -translate-x-1/2 w-32 h-40 bg-gray-200 border-4 border-white shadow-lg rounded-lg flex items-center justify-center overflow-hidden z-20">
+                     <span class="text-xs text-center text-gray-400 font-bold px-2">IMG<br>EBOOK</span>
+                     <!-- <img src="URL_MINI_MOCKUP.png" class="w-full h-full object-cover"> -->
+                </div>
+
+                <!-- Ribbon -->
+                <div class="absolute top-0 right-0 -mr-2 -mt-2 w-32 h-32 overflow-hidden z-10">
+                    <div class="bg-red-500 text-white text-sm font-bold py-1 px-10 absolute top-8 right-[-2.5rem] transform rotate-45 shadow-md">
+                        -68% OFF
+                    </div>
+                </div>
+
+                <div class="text-center mt-16"> <!-- Added margin top to account for image -->
+                    <p class="text-gray-500 text-lg line-through mb-2">$24.99</p>
+                    <p class="text-6xl font-extrabold text-brand-dark mb-4">$7.99<span class="text-xl font-medium text-gray-500">USD</span></p>
+                    <p class="text-sm text-red-500 font-bold bg-red-50 inline-block px-3 py-1 rounded-full mb-6">⏰ Precio especial por tiempo limitado</p>
+                </div>
+
+                <div class="space-y-3 text-left mb-8 px-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-check text-green-500 mr-3"></i>
+                        <span>2 archivos PDF (Ebook + Anexo)</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check text-green-500 mr-3"></i>
+                        <span>40+ páginas de estrategias</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check text-green-500 mr-3"></i>
+                        <span><strong>5 Imprimibles</strong> listos para usar</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check text-green-500 mr-3"></i>
+                        <span>Basado en neurociencia infantil</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check text-green-500 mr-3"></i>
+                        <span>Acceso inmediato y vitalicio</span>
+                    </div>
+                </div>
+
+                <button class="w-full bg-brand-accent hover:bg-brand-accentHover text-white font-bold text-xl py-4 px-6 rounded-xl shadow-lg transition-all transform hover:-translate-y-1 animate-pulse">
+                    SÍ, QUIERO EL KIT POR $7.99 <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+                
+                <div class="mt-4 flex justify-center items-center text-xs text-gray-500">
+                    <i class="fas fa-lock mr-1"></i> Pago 100% seguro vía Hotmart
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 7: GARANTÍA -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-3xl mx-auto flex flex-col md:flex-row items-center gap-8 border-4 border-gray-100 p-8 rounded-2xl">
+            <div class="flex-shrink-0">
+                <img src="https://cdn-icons-png.flaticon.com/512/2953/2953363.png" alt="Garantía" class="w-32 h-32 opacity-80">
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold text-brand-dark mb-3">🔒 Garantía de 7 Días - Riesgo CERO</h3>
+                <p class="text-gray-600 mb-4">
+                    Pruébalo durante 7 días completos. Lee el ebook, usa los imprimibles, aplica las estrategias. 
+                    Si no ves cambios, si no te ayuda, o si simplemente cambias de opinión, te devolvemos el 100% de tu dinero.
+                </p>
+                <p class="font-bold text-brand-main">Sin preguntas. Sin complicaciones.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 8: PARA QUIÉN ES -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10">
+            <!-- Para ti -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border-t-4 border-green-500">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                    <i class="fas fa-check-circle text-green-500 mr-3"></i> Este ebook ES para ti si:
+                </h3>
+                <ul class="space-y-3">
+                    <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> Las rabietas de tu hijo te desbordan.</li>
+                    <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> Sientes culpa cuando pierdes la paciencia.</li>
+                    <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> Quieres entender qué pasa en su cerebro.</li>
+                    <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> Buscas herramientas prácticas, no teoría.</li>
+                </ul>
+            </div>
+            
+            <!-- NO es para ti -->
+            <div class="bg-white p-8 rounded-xl shadow-sm border-t-4 border-red-400">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                    <i class="fas fa-times-circle text-red-400 mr-3"></i> Este ebook NO es para ti si:
+                </h3>
+                <ul class="space-y-3">
+                    <li class="flex items-start"><i class="fas fa-times text-red-400 mt-1 mr-3"></i> Crees que las rabietas son "manipulación".</li>
+                    <li class="flex items-start"><i class="fas fa-times text-red-400 mt-1 mr-3"></i> Buscas una solución mágica sin esfuerzo.</li>
+                    <li class="flex items-start"><i class="fas fa-times text-red-400 mt-1 mr-3"></i> Prefieres métodos autoritarios o castigos.</li>
+                    <li class="flex items-start"><i class="fas fa-times text-red-400 mt-1 mr-3"></i> No te interesa comprender sus emociones.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 9: FAQ -->
+    <section class="py-16 px-4 bg-white">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-10 text-brand-dark">Preguntas Frecuentes</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq1" class="faq-input hidden">
+                    <label for="faq1" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Este ebook realmente funciona?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">Está basado en neurociencia infantil, inteligencia emocional y disciplina positiva. Las técnicas están probadas por miles de familias. No es magia, es comprensión + herramientas prácticas.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq2" class="faq-input hidden">
+                    <label for="faq2" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Para qué edades funciona?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">Las estrategias funcionan principalmente para niños de 2 a 8 años, que es cuando las rabietas son más frecuentes e intensas.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq3" class="faq-input hidden">
+                    <label for="faq3" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Es solo teoría o tiene herramientas prácticas?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">Cada capítulo tiene ejemplos concretos, frases específicas que puedes usar, y 5 imprimibles descargables para aplicar HOY mismo.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq4" class="faq-input hidden">
+                    <label for="faq4" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        Mi hijo tiene rabietas muy intensas, ¿me servirá?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">Sí. El Capítulo 1 explica la diferencia entre berrinche y necesidad emocional profunda. Aprenderás a identificar qué necesita tu hijo en cada momento.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq5" class="faq-input hidden">
+                    <label for="faq5" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Y si no veo resultados?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">Tienes 7 días de garantía. Si no estás satisfecho, te devolvemos el 100% de tu dinero sin preguntas.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq6" class="faq-input hidden">
+                    <label for="faq6" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Cuándo recibo el ebook?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">INMEDIATAMENTE después del pago. Te llega un email con 2 enlaces: el ebook principal y el anexo de imprimibles.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 7 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq7" class="faq-input hidden">
+                    <label for="faq7" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Puedo leerlo en mi celular/tablet?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">Sí, son PDFs optimizados para cualquier dispositivo: celular, tablet, computadora o Kindle.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 8 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq8" class="faq-input hidden">
+                    <label for="faq8" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Necesito experiencia previa o conocimientos de psicología?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">No. Está escrito para padres y madres reales, sin tecnicismos complicados. Si te importa tu hijo, puedes aplicarlo.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 9 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq9" class="faq-input hidden">
+                    <label for="faq9" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Viene impreso o es digital?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">Es 100% digital. Lo descargas al instante y puedes imprimir los recursos si lo deseas.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 10 -->
+                <div class="border rounded-lg overflow-hidden">
+                    <input type="checkbox" id="faq10" class="faq-input hidden">
+                    <label for="faq10" class="flex justify-between items-center p-4 bg-gray-50 cursor-pointer font-bold text-gray-800 hover:bg-gray-100 transition">
+                        ¿Qué pasa si las rabietas son por pantallas?
+                        <i class="fas fa-chevron-down text-brand-main transition-transform duration-300"></i>
+                    </label>
+                    <div class="faq-content bg-white px-4 text-gray-600">
+                        <p class="py-4">El Capítulo 5 aborda específicamente el rol de las pantallas en las rabietas modernas y cómo manejarlo con límites amorosos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 10: ÚLTIMO LLAMADO -->
+    <footer class="bg-teal-900 text-white py-16 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold mb-6">Tu hijo no necesita un padre perfecto.</h2>
+            <p class="text-xl text-teal-100 mb-8">Necesita uno presente que esté dispuesto a entender. Y ese eres tú.</p>
+            
+            <div class="bg-white/10 p-6 rounded-xl backdrop-blur-sm mb-8">
+                <p class="mb-4 text-lg">Detrás de cada rabieta no hay un niño difícil. Hay un cerebro inmaduro aprendiendo.</p>
+                <p class="font-bold">¿Por qué esperar a la próxima crisis?</p>
+            </div>
+
+            <a href="#oferta" class="inline-block bg-brand-accent hover:bg-brand-accentHover text-white font-bold text-xl py-4 px-10 rounded-full shadow-lg transition transform hover:scale-105">
+                SÍ, QUIERO ACOMPAÑAR CON CALMA ($7.99)
+            </a>
+            
+            <div class="mt-12 text-sm text-teal-400 border-t border-teal-800 pt-8">
+                <p class="font-bold mb-2">Editorial Creando Conciencia</p>
+                <p class="mb-4">Promoviendo educación emocional, conciencia y bienestar familiar.</p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#" class="hover:text-white">Política de privacidad</a>
+                    <a href="#" class="hover:text-white">Términos y condiciones</a>
+                    <a href="#" class="hover:text-white">Contacto</a>
+                </div>
+                <p class="mt-4">© 2025 Editorial Creando Conciencia. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para Smooth Scroll -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
